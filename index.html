@@ -131,7 +131,7 @@
                             <select id="tarea-operadora">
                                 <option value="Valeria">Valeria</option>
                                 <option value="Maria E.">Maria E.</option>
-                                <option value="Turno">Turno</option>
+                                <option value="Nahomi">Nahomi</option>
                                 <option value="Paula">Paula</option>
                                 <option value="Fernanda">Fernanda</option>
                                 <option value="Evelin">Evelin</option>
@@ -159,7 +159,7 @@
 
     <script>
         // --- NAVEGACIÓN Y LOGIN CON MEMORIA DE SESIÓN ---
-        const validUsers = ['melizalde', 'pbustamante', 'epaucar', 'arobles', 'mquito', 'varteaga'];
+        const validUsers = ['melizalde', 'pbustamante', 'epaucar', 'nsanmartin', 'mquito', 'varteaga'];
 
         // Al cargar la página, verificamos si ya había iniciado sesión
         window.onload = function() {
@@ -197,16 +197,16 @@
 
         // --- LÓGICA CALENDARIO DE BASURA (AHORA EN MAYÚSCULAS) ---
         const rotacionBasura = {
-            1: { 1: "Valeria", 2: "Maria E.", 3: "Turno", 4: "Paula", 5: "Turno", 6: "Maria E.", 0: "Fernanda" },
+            1: { 1: "Valeria", 2: "Maria E.", 3: "Nahomi", 4: "Paula", 5: "Nahomi", 6: "Maria E.", 0: "Fernanda" },
             2: { 1: "Valeria", 2: "Maria E.", 3: "Paula", 4: "Fernanda", 5: "Paula", 6: "Maria E.", 0: "Valeria" },
-            3: { 1: "Turno", 2: "Maria E.", 3: "Paula", 4: "Turno", 5: "Paula", 6: "Maria E.", 0: "Valeria" },
-            4: { 1: "Fernanda", 2: "Maria E.", 3: "Turno", 4: "Paula", 5: "Turno", 6: "Maria E.", 0: "Fernanda" }
+            3: { 1: "Nahomi", 2: "Maria E.", 3: "Paula", 4: "Nahomi", 5: "Paula", 6: "Maria E.", 0: "Valeria" },
+            4: { 1: "Fernanda", 2: "Maria E.", 3: "Nahomi", 4: "Paula", 5: "Nahomi", 6: "Maria E.", 0: "Fernanda" }
         };
 
         const coloresChicas = {
             "Valeria": { bg: "#b3e5fc", text: "#01579b" },   
             "Maria E.": { bg: "#f8bbd0", text: "#880e4f" },  
-            "Turno": { bg: "#fff9c4", text: "#f57f17" },   
+            "Nahomi": { bg: "#fff9c4", text: "#f57f17" },   
             "Paula": { bg: "#e1bee7", text: "#4a148c" },     
             "Fernanda": { bg: "#c8e6c9", text: "#1b5e20" }   
         };
